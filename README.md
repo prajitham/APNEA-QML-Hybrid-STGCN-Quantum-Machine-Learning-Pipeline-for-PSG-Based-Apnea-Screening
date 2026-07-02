@@ -38,7 +38,7 @@ The project's data folder (raw MIT-BIH PSG records, trained models, and precompu
 
 ## Data & Model Folder
 
-The full project folder (`APNEA_QML_PROJECT/`) — containing `data/`, `models/`, `outputs/`, `src/`, and `configs/` — is available here:
+The full project folder (`APNEA_QML_PROJECT_CLEAN/`) — containing `data/`, `models/`, `outputs/`, `src/`, and `configs/` — is available here:
 
 **[Google Drive: APNEA_QML_PROJECT project folder](https://drive.google.com/drive/folders/1jfPoc0dpBx6kHoz3xypH7MYaEwsSGclU?usp=sharing)**
 
@@ -50,15 +50,15 @@ A copy of the same notebook is also included in this repository (`APNEA_QML_PIPE
 
 ## How to Run
 
-This notebook is designed to run on **Google Colab** and expects the project folder to be available in Google Drive at `MyDrive/APNEA_QML_PROJECT`.
+This notebook is designed to run on **Google Colab** and expects the project folder to be available in Google Drive at `MyDrive/APNEA_QML_PROJECT_CLEAN`.
 
 1. Open the [Drive folder link](https://drive.google.com/drive/folders/1jfPoc0dpBx6kHoz3xypH7MYaEwsSGclU?usp=sharing) above.
-2. Click **"Add shortcut to Drive"** and place the shortcut directly in **My Drive** (do not rename it — it must remain `APNEA_QML_PROJECT`).
+2. Click **"Add shortcut to Drive"** and place the shortcut directly in **My Drive** (do not rename it — it must remain `APNEA_QML_PROJECT_CLEAN`).
    - This adds a shortcut to *your own* Drive; the underlying files stay in place and are not duplicated.
 3. Open the notebook using the [Colab link](https://colab.research.google.com/drive/1nP1YeWe5yFtvlhdUIbktOqCOe5kiHe5W?usp=sharing) above (or upload `APNEA_QML_PIPELINE_f.ipynb` from this repo to [Google Colab](https://colab.research.google.com) instead).
 4. Run all cells (**Runtime → Run all**). The notebook will prompt for Drive authorization on the first cell, then mount your Drive and locate the project folder automatically via the shortcut.
 
-No manual path editing is required as long as the shortcut is named exactly `APNEA_QML_PROJECT` and placed in the root of My Drive.
+No manual path editing is required as long as the shortcut is named exactly `APNEA_QML_PROJECT_CLEAN` and placed in the root of My Drive.
 
 ## Requirements
 
